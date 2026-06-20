@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Slice Game",
+  "version": "1.0",
+  "description": "Turn any website into a slicing game",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["slice-game.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
